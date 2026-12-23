@@ -47,8 +47,8 @@ than repeat.
 Write yourself a four-line read:
 1. **What it is, for whom** — in plain words.
 2. **Register** — era, temperature, seriousness, craft level, humour or none.
-   Name it precisely ("Ulm-school sober", "zine-punk", "1970s NASA manual",
-   "Muji-quiet", "Memphis-loud").
+   Name it precisely, in the two or three words one designer would say to
+   another.
 3. **What it already has** — existing marks, palettes, type, that references
    should sit beside, not fight.
 4. **What it must not become** — the obvious wrong turn.
@@ -64,16 +64,11 @@ solved the same problem — with one line of *why it fits this project*, and
 **2–4 searches** each. Do not settle for one obvious direction: the user wants
 a catalog of possibilities, not a single vector.
 
-Shape the set along more than one axis: **era** (interwar / postwar / 70s /
-Y2K / now), **geography** (Swiss, Dutch, Japanese, Polish, Czech, Cuban,
-Brazilian, Scandinavian design cultures each have distinct, well-pinned
-corpora), **medium & technique** (letterpress, risograph, screenprint,
-blind emboss, sign paint, engraving, CRT, plotter), **tone**. Include at least
-one **lateral** direction from outside the obvious artifact class — for a
-logo: hallmarks & maker's marks, cartographic symbols, railway heraldry,
-pharmacy signage, bookplate monograms, cattle brands; for posters: matchbox
-labels, protest print, record sleeves, scientific diagrams, wayfinding,
-theatre bills; for UI: instrument panels, timetables, ledgers, field guides.
+Shape the set along more than one axis: **era**, **geography** (national
+design cultures each have a distinct, well-pinned corpus), **medium &
+technique**, **tone**. Include at least one **lateral** direction from outside
+the obvious artifact class: another kind of object that solved the same
+problem or makes the same gesture.
 
 **How Pinterest search behaves**, and therefore how to word queries:
 - It is a lay search over what people pinned. 2–5 words, noun-anchored on the
@@ -81,15 +76,12 @@ theatre bills; for UI: instrument panels, timetables, ledgers, field guides.
   `packaging`, `signage`, `type specimen`, `editorial layout`, `title card`),
   plus one or two precise modifiers. No sentences, no quotes or operators, no
   negatives.
-- Named movements, studios and designers work when they're heavily pinned
-  (Müller-Brockmann, Vignelli, Crouwel, Aicher, Rand, Bass, Weingart, Karel
-  Martens, Experimental Jetset, Studio Dumbar, Tadanori Yokoo, Ikko Tanaka,
-  Bruno Munari, Olivetti, Braun, Penguin, Pentagram…). Obscure names return
-  five pins and a page of padding — pair every sharp query with an anchor
-  query that is sure to be populated.
-- Per direction: one **anchor** (`swiss international style poster`), then
-  **sharp** ones (`müller-brockmann tonhalle poster`, `wim crouwel stedelijk
-  catalogue`, `letterpress wood type playbill`).
+- Named movements, studios and designers work when they're heavily pinned.
+  Obscure names return five pins and a page of padding — pair every sharp
+  query with an anchor query that is sure to be populated.
+- Per direction: one **anchor**, the broad query for the territory, then
+  **sharp** ones that name a maker, a work, a technique or a period inside
+  it.
 - At most one style adjective, and skip `minimal`, `geometric`, `modern`,
   `clean`, `best` altogether — they rank listicle covers and font promos
   above real work. Anchor on a subject noun instead: `crochet hook logo`,
@@ -98,21 +90,7 @@ theatre bills; for UI: instrument panels, timetables, ledgers, field guides.
   the project's own name, commas inside a query (commas split searches).
 
 Reference is adjacent, not literal: look for people who solved a *similar*
-problem beautifully, not for the thing itself. A moodboard for a Pinterest
-downloader's logo is not "download icon" — it is marks about pulling,
-collecting, pins, magpies, archives.
-
-Worked example — this very repo (pinrip, a blunt one-word CLI that pulls
-full-res images off Pinterest; sober-playful, monospace README, red pin
-logo), ask `/pinrip logo`:
-- *Postwar Swiss/German trademarks* — the register is that plain and exact.
-  `swiss trademark 1960s`, `otl aicher pictogram`, `gerstner kutter logo`
-- *Pin, hook, magpie: the gesture of taking* — the verb is the brand.
-  `single line logo pin`, `magpie logo mark`, `hook logo minimal geometric`
-- *Tool marks & hallmarks* — a CLI is a tool; tools get stamped.
-  `hallmark maker's mark stamp`, `hardware brand logo 1950s`, `blacksmith touchmark`
-- *Red one-word wordmarks* — sits beside the existing red pin.
-  `red wordmark logo lowercase`, `monospace wordmark logo`
+problem beautifully, not for the thing itself.
 
 Show the brief before running: directions, the why-line, the queries, the
 target. Then go — don't wait for approval unless the user asked to be asked.
